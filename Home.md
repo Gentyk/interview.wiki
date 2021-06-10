@@ -9,4 +9,4 @@
 
 # Linux
 1. посчитать контрольныю сумму ```md5sum```
-например, ```sudo md5sum /dev/vdc
+например, ```sudo md5sum /dev/vdc```
